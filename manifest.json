@@ -1,0 +1,9 @@
+{
+ "applicationId": "de.zuschnittplaner.app",
+ "version": "23.0.0",
+ "resourcesURL": "https://raw.githubusercontent.com/LSHR02/Zuschnittoptimierung-Updates/main/resources-23.neu",
+ "data": {
+  "notes": "Neue Oberfläche mit Reitern, Korpus je Teil, Preise pro m² mit Gesamtpreis.",
+  "date": "2026-11-28"
+ }
+}
