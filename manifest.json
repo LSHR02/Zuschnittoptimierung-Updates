@@ -1,9 +1,11 @@
 {
  "applicationId": "de.zuschnittplaner.app",
- "version": "23.0.0",
- "resourcesURL": "https://raw.githubusercontent.com/LSHR02/Zuschnittoptimierung-Updates/main/resources-23.neu",
+ "version": "23.1.0",
+ "resourcesURL": "https://raw.githubusercontent.com/LSHR02/Zuschnittoptimierung-Updates/main/resources-23.1.0.neu",
  "data": {
-  "notes": "Neue Oberfläche mit Reitern, Korpus je Teil, Preise pro m² mit Gesamtpreis.",
-  "date": "2026-11-28"
+  "notes": "Druck und PDF nur schwarz-weiß, Fehler in der Summenzeile behoben.",
+  "date": "2026-11-29",
+  "size": 816409,
+  "sha256": "10e4eec285ed2d5a163cc1514c8e791935bb8274e86cb0fad2d00f7cd6cd25ba"
  }
 }
