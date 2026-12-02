@@ -1,11 +1,11 @@
 {
  "applicationId": "de.zuschnittplaner.app",
- "version": "23.4.0",
- "resourcesURL": "https://raw.githubusercontent.com/LSHR02/Zuschnittoptimierung-Updates/main/resources-23.4.0.neu",
+ "version": "23.5.0",
+ "resourcesURL": "https://raw.githubusercontent.com/LSHR02/Zuschnittoptimierung-Updates/main/resources-23.5.0.neu",
  "data": {
-  "notes": "Kanten in den Teilelisten (abwählbar), zwei Plattenpläne pro Druckseite.",
+  "notes": "Druck und PDF ohne Maserung.",
   "date": "2026-12-02",
-  "size": 821995,
-  "sha256": "7895c3ee5d19a283eb2bf86a49e1235e9758a1cb7f7a253c65ff42e0d371754b"
+  "size": 822197,
+  "sha256": "87f1aa9467ae1d83b4c8bb436b9780889e9bd2a53a9ece2319863354871621d3"
  }
 }
