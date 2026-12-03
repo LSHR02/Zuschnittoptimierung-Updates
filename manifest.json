@@ -1,11 +1,11 @@
 {
  "applicationId": "de.zuschnittplaner.app",
- "version": "23.5.0",
- "resourcesURL": "https://raw.githubusercontent.com/LSHR02/Zuschnittoptimierung-Updates/main/resources-23.5.0.neu",
+ "version": "23.6.0",
+ "resourcesURL": "https://raw.githubusercontent.com/LSHR02/Zuschnittoptimierung-Updates/main/resources-23.6.0.neu",
  "data": {
-  "notes": "Druck und PDF ohne Maserung.",
-  "date": "2026-12-02",
-  "size": 822197,
-  "sha256": "87f1aa9467ae1d83b4c8bb436b9780889e9bd2a53a9ece2319863354871621d3"
+  "notes": "Druck: zwei Plattenpläne pro Seite gleich groß auf je einer halben A4-Seite.",
+  "date": "2026-12-03",
+  "size": 825510,
+  "sha256": "2bbd9c4c49cff7a9a81e97ed00eef69023bb961a5704de8e3c924dc7d08f6156"
  }
 }
